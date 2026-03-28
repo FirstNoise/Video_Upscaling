@@ -1,0 +1,110 @@
+/* ui/src/styles/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  color-scheme: dark;
+  --panel-border: rgba(255, 255, 255, 0.1);
+  --panel-soft: rgba(255, 255, 255, 0.05);
+  --panel-deep: rgba(7, 16, 28, 0.82);
+}
+
+body {
+  @apply select-none;
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(96, 165, 250, 0.16), transparent 28%),
+    radial-gradient(circle at 85% 20%, rgba(45, 212, 191, 0.12), transparent 24%),
+    radial-gradient(circle at 52% 100%, rgba(59, 130, 246, 0.1), transparent 30%),
+    #050914;
+  color: #e5eefc;
+  font-family: "Segoe UI", "Noto Sans KR", sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, rgba(255, 255, 255, 0.55), transparent 88%);
+  opacity: 0.28;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.30);
+  border-radius: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+img {
+  -webkit-user-drag: none;
+}
+
+.dashboard-marquee {
+  position: relative;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.dashboard-marquee-track {
+  display: inline-flex;
+  min-width: max-content;
+  align-items: center;
+  gap: 2.75rem;
+  padding-right: 2.75rem;
+  animation: dashboard-marquee-scroll 16s linear infinite;
+  will-change: transform;
+}
+
+.dashboard-marquee-track span {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+@keyframes dashboard-marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(calc(-50% - 1.375rem));
+  }
+}

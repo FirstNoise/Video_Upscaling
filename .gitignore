@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+
+# Node / Electron dependencies
+/node_modules/
+/ui/node_modules/
+
+# Frontend build output
+/ui/dist/
+
+# Electron runtime cache and app data
+/electron-runtime/
+
+# Python virtualenv and caches
+/python/.venv/
+/python/__pycache__/
+/python/**/*.py[cod]
+
+# Python runtime outputs
+/python/dashboard-jobs/
+/python/out/
+/python/preview-cache/
+/python/temp/
+/python/tmp-parallel-tests/
+
+# Local test media and generated previews
+/python/*.mp4
+/python/*.mkv
+/python/*.jpg
+/Upscaling-done/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Build artifacts
+*.spec.bak
+s
+resources

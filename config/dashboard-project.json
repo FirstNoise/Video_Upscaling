@@ -1,0 +1,16 @@
+{
+  "outputDirectory": null,
+  "lastSourceDirectory": "D:\\AdultAnime",
+  "residentModelCount": 2,
+  "audioMode": "현상 유지",
+  "upscaleTarget": "1440p",
+  "frameInterpolationEnabled": false,
+  "upscaleEngineMode": "AI 전용",
+  "interpolationEngineMode": "AI 전용",
+  "parallelProcessMode": "병렬 복수 처리",
+  "parallelSegmentCount": "2구간",
+  "frameTarget": "30",
+  "extension": "MKV",
+  "codec": "AV1",
+  "previewInterval": "1"
+}

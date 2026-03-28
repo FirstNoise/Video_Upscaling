@@ -1,0 +1,38 @@
+{
+  "name": "video_upscaling",
+  "productName": "Video_Upscaling",
+  "version": "2.0.0",
+  "description": "Video Upscaling Desktop App",
+  "author": "unknown",
+
+  "main": "electron/main.js",
+  "scripts": {
+    "dev:ui": "cd ui && npm.cmd run dev",
+    "dev:electron": "cross-env NODE_ENV=development electronmon .",
+    "build:ui": "cd ui && npm run build",
+    "electron:prod": "electron .",
+    "dev": "cross-env NODE_ENV=development electronmon ."
+  },
+  "electronmon": {
+    "patterns": [
+      "!Upscaling-done/**",
+      "!electron-runtime",
+      "!electron-runtime/**",
+      "!electron-runtime/**/*",
+      "!python/temp/**",
+      "!python/out/**",
+      "!temp/**",
+      "!**/preview-cache/**",
+      "!config/dashboard-project.json"
+    ]
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "32.2.0",
+    "electron-builder": "^26.0.12",
+    "electronmon": "^2.0.4"
+  },
+  "dependencies": {
+    "mime-types": "^3.0.1"
+  }
+}

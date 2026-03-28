@@ -1,0 +1,12 @@
+/* ui/dialogs/settings.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#1c1d20] text-neutral-200 select-none;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+}

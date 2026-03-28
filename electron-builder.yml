@@ -1,0 +1,40 @@
+appId: com.video_upscaling.app
+productName: Video_Upscaling
+
+directories:
+  output: dist
+
+files:
+  - electron/**
+  - ui/dist/**
+  - "!WWMM/ui/dist/**"
+  - "!EFMM/ui/dist/**"
+  - "!WWMM/python/**"
+  - "!EFMM/python/**"
+
+extraMetadata:
+  main: electron/main.build.js
+
+extraResources:
+
+  - from: config
+    to: config
+
+  - from: python/dist/
+    to: python
+
+  - from: python/resources/
+    to: python/resources
+
+
+win:
+  target:
+    - portable
+
+  icon: python/resources/dashboard/app_icon.ico
+
+portable:
+  artifactName: "video-upscaling.exe"
+  requestExecutionLevel: user
+  useZip: false
+  unpackDirName: "."

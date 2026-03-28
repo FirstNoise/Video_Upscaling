@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    // Vite 전용 설정
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": false,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    // 엄격 모드
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // React 타입 추가 (핵심!)
+    "types": ["vite/client", "@types/react", "@types/react-dom",]
+  },
+
+  "files": ["src/global.d.ts"],
+
+  "include": [
+    "src",
+    "dialogs/**/*",
+    "ui/src",
+    "**/*.d.ts"
+  ]
+}
